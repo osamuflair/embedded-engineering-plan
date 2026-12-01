@@ -21,3 +21,4 @@ Each folder is a standalone project, simulated using [Wokwi](https://wokwi.com) 
 - `arduino-spi-shift-register/` — SPI with a 74HC595 shift register: a binary counter on 8 LEDs, sent as one byte with a latch.
 - `arduino-external-interrupt/` — Interrupts: a button on an interrupt pin toggles an LED through an ISR with a debounce, and counters show one tap firing the interrupt 146 times.
 - `arduino-timer-interrupt/` — Hardware timers: Timer1 in CTC mode fires an interrupt every second to blink an LED and count seconds, set up directly through the timer registers with no `millis()`.
+- `arduino-freertos-tasks/` — FreeRTOS basics: two tasks (an LED blink and a Serial print) run by the scheduler with `xTaskCreate` and `vTaskDelay`, and an empty `loop()`.
