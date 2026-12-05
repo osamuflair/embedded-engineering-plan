@@ -1,6 +1,6 @@
 # Embedded Engineering Plan
 
-Self-directed journey into embedded systems development, following an 11-month learning plan — starting from Arduino fundamentals and progressing toward deeper embedded topics (timers, UART, I2C, SPI, state machines, FreeRTOS).
+Self-directed journey into embedded systems development, following an 11-month learning plan. The Arduino phase (digital and analog I/O, timing, UART, I²C, SPI, interrupts, hardware timers, FreeRTOS) is finished. The STM32 phase is next, following Miro Samek's [Modern Embedded Systems Programming](https://www.state-machine.com/video-course) course.
 
 Each folder is a standalone project, simulated using [Wokwi](https://wokwi.com) and built with PlatformIO.
 
