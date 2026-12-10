@@ -1,6 +1,6 @@
 
 int main(void) {
-    int counter = 0;
+    unsigned counter = 0;
     ++counter;
     ++counter;
     ++counter;
