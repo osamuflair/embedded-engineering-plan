@@ -3,7 +3,7 @@
 Lesson 1 of Miro Samek's "Modern Embedded Systems Programming" course: how a computer counts. A counter variable is incremented 21 times and watched in the Keil simulator.
 
 ## What it does
-`main()` defines `unsigned counter = 0;` and runs `++counter;` 21 times. Nothing is printed or blinked. The point is to watch it in the debugger. The first version used a signed `int`, and the homework changed it to `unsigned` int.
+`main()` defines `unsigned counter = 0;` and runs `++counter;` 21 times. Nothing is printed or blinked. The point is to watch it in the debugger. The first version used a signed `int`, and the homework changed it to `unsigned int`.
 
 ## How it works
 Built with Keil MDK Community (Arm Compiler 6, optimisation `-O0`) for the TM4C123 (Cortex-M4) and run in the **simulator**, so no board is needed. In the debugger I stepped one line at a time with the Disassembly, Registers, Memory and Locals views open.
