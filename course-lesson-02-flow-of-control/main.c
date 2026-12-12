@@ -1,8 +1,7 @@
-
 int main(void) {
-    int counter = 0;
-	  while(counter < 21){
-		  ++counter;
-	  }
-	  return 0;
+  int counter = 0;
+  while (counter < 21) {
+    ++counter;
+  }
+  return 0;
 }
